@@ -1,4 +1,4 @@
-Welcome to the butterbean wiki!
+Welcome to the ButterBean wiki!
 
 ## Tutorial Series:
 
